@@ -6,7 +6,7 @@ Over the past decade of building software and hardware startups, I’ve develope
 
 I’ve since advised and taught IP strategy to hundreds of founders and transitioning academics, while helping fellow attorneys adopt more efficient methods and modern tools.
 
-# Building What’s Missing
+**Building What’s Missing**
 I am a builder at heart. Throughout my career, I’ve developed internal software to make the patent workflow less painful: first as custom legacy tools and more recently by integrating AI. While some remain internal, others have evolved into public resources like [Patent Signals](https://patentsignals.com).
 
 I am constantly surprised by the lack of innovation in patent tooling outside of the industry’s "big players." Before I could build what was missing, I needed to catalog what already existed, and I was shocked to find that no one had organized it.
