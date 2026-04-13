@@ -2,9 +2,16 @@
 
 > A curated list of open-source tools, libraries, datasets, and resources for working with patent data across USPTO, EPO, and international patent offices.
 
-I have 20 patents to my name as an inventor and have spent years building tools in this space, including [Patent Signals](https://patentsignals.com). After surveying 873 patent-related repositories across GitHub, one thing was obvious: the tools exist, but nobody had organized them. This is that list.
+Over the past decade of building software and hardware startups, I’ve developed a deep, hands-on expertise in IP strategy. While leading [CareBand](https://carebandremembers.com), an IoT wearable for dementia care, I was mentored by elite patent attorneys and technical advisors in the nuances of IP prosecution and enforcement. This journey led me to become the primary inventor on 20+ granted patents. Most notably, a 2018 filing of mine has accumulated over 500 forward citations, serving as foundational prior art that hundreds of subsequent inventors have had to navigate.
 
-The gap section at the bottom is just as important as the tools.
+I’ve since advised and taught IP strategy to hundreds of founders and transitioning academics, while helping fellow attorneys adopt more efficient methods and modern tools.
+
+# Building What’s Missing
+I am a builder at heart. Throughout my career, I’ve developed internal software to make the patent workflow less painful: first as custom legacy tools and more recently by integrating AI. While some remain internal, others have evolved into public resources like [Patent Signals](https://patentsignals.com).
+
+I am constantly surprised by the lack of innovation in patent tooling outside of the industry’s "big players." Before I could build what was missing, I needed to catalog what already existed, and I was shocked to find that no one had organized it.
+
+This list is the result: a curated index of the best open-source patent tools across the USPTO, EPO, and international offices. The "Gaps" section at the bottom is just as important as the tools. It’s an honest look at where the industry is still falling short and where the next generation of builders needs to focus.
 
 ---
 
@@ -170,9 +177,17 @@ Tools must be open-source and patent-related. Quality over quantity. If a repo i
 
 ## About
 
-Built by [Adam Sobol](https://adamrusseksobol.com), founder of [Lobos Innovation](https://lobosinnovation.com) and creator of [Patent Signals](https://patentsignals.com). 20 patents filed as an inventor. This list came out of a systematic survey of 873 patent-related repositories on GitHub, conducted in April 2026.
+Built by [Adam Russek-Sobol](https://adamrusseksobol.com).
 
-The full analysis, including gap analysis and builder profiles, is documented at [Patent Signals](https://patentsignals.com).
+I spent years as a founder and inventor before I ever looked at this space from the tooling side. My hardware company, CareBand, developed a wearable for seniors with dementia that used LoRa radio to track location without the need for cellular or WiFi. What started as prototypes in a dorm room eventually secured multiple NIH grants totaling over $2 million and resulted in 20+ granted patents across IoT, edge computing, LPWAN, and health monitoring.
+
+That work pulled me deep into IP strategy, first for my own ventures, then for others. Helping people navigate the patent process is what made me love this space, and it's what I do now as a startup advisor and commercialization partner for founders, universities, and investors.
+
+But throughout that journey, one thing kept bothering me: patent tooling is genuinely broken. Search is fragmented across global offices, prosecution tracking often requires expensive legacy software, and while the underlying data is public, the open-source infrastructure to use it is scattered across hundreds of unorganized repositories.
+
+After surveying 873 of those repositories, I built this list to provide the clarity I wish I'd had.
+
+I am the founder of [Lobos Innovation](https://lobosinnovation.com) and the creator of [Patent Signals](https://patentsignals.com). I speak frequently on IoT and connected devices (TEDxDayton, The Things Conference, LoRa Alliance World Expo) and run [Founders Therapy](https://founderstherapy.io) in Chicago.
 
 ---
 
